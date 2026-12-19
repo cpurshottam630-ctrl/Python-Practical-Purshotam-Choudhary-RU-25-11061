@@ -1,0 +1,11 @@
+ID,Name,Branch,Score,Status
+S01,Aarav,CSE,82,Pass
+S02,Diya,ECE,74,Pass
+S03,Kabir,CSE,55,Fail
+S04,Meera,MECH,68,Pass
+S05,Ishaan,ECE,91,Pass
+S06,Anaya,MECH,47,Fail
+S07,Rohan,CSE,63,Pass
+S08,Tara,ECE,58,Fail
+S09,Vivaan,MECH,77,Pass
+S10,Zoya,CSE,88,Pass

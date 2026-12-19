@@ -1,0 +1,79 @@
+{
+    "summary": {
+        "overall": {
+            "count": 10,
+            "mean": 70.3,
+            "min": 47,
+            "max": 91
+        },
+        "CSE": {
+            "count": 4,
+            "mean": 72.0,
+            "min": 55,
+            "max": 88
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 74.33,
+            "min": 58,
+            "max": 91
+        },
+        "MECH": {
+            "count": 3,
+            "mean": 64.0,
+            "min": 47,
+            "max": 77
+        }
+    },
+    "records": [
+        {
+            "ID": "S01",
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 82,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S02",
+            "Name": "Diya",
+            "Branch": "ECE",
+            "Score": 74,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S04",
+            "Name": "Meera",
+            "Branch": "MECH",
+            "Score": 68,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S05",
+            "Name": "Ishaan",
+            "Branch": "ECE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S07",
+            "Name": "Rohan",
+            "Branch": "CSE",
+            "Score": 63,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S09",
+            "Name": "Vivaan",
+            "Branch": "MECH",
+            "Score": 77,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S10",
+            "Name": "Zoya",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        }
+    ]
+}
